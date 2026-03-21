@@ -5,6 +5,7 @@ terraform {
     region  = "us-west-2"
     encrypt = true
     #    dynamodb_table = "terralock"
+    use_lockfile = true
 
   }
 }
