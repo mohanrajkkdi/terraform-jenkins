@@ -1,6 +1,6 @@
-sgname      = "prod-sg-21"
+sgname      = "honda-unicorn-linux"
 cidr        = ["0.0.0.0/0"]
 mytag       = "DEV_server"
-amiid       = "ami-03caad32a158f72db"
+amiid       = "ami-0fc4d5701d7d01764"
 machinetype = "t2.micro"
-keyname     = "28mercury"
+keyname     = "honda-unicorn-key"
